@@ -12,3 +12,4 @@
 |                 | `/create-problem`        | 문제 생성 화면             |
 ||`/create-template`|문제 템플릿 적용 화면|
 ||`/create-download`|완성된 문제 download|
+||`/pdf-preview`|PDF 미리보기 화면|
